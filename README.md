@@ -227,20 +227,6 @@ All information should be considered general information and not a substitute fo
 
 ---
 
-<div align="center">
-
-## MLDetect
-
-### Trusted Wealth Recovery & Financial Fraud Investigation
-
-**Investigate • Trace • Recover**
-
-[Website](https://mldetect.com/) • [GitHub](https://github.com/mldetect) • [Blog](https://mldetect.com/blog/)
-
-</div>
-
----
-
 ## 🌐 Official Website
 
 **MLDetect operates through:**

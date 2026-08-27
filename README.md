@@ -214,27 +214,31 @@ We focus on:
 - **Fraud investigation**
 - **Client-focused support**
 - **Responsible recovery practices**
+       
+---
+
+## 📌 Disclaimer
+
+MLDetect does not guarantee that lost funds or assets can be recovered.
+
+The possibility of recovery depends on individual case circumstances, transaction history, available evidence, applicable laws, jurisdiction, and other factors.
+
+All information should be considered general information and not a substitute for independent legal or financial advice.
 
 ---
 
-## 📋 Investigation Process
+<div align="center">
 
-```text
-Initial Consultation
-        ↓
-Case Assessment
-        ↓
-Financial Investigation
-        ↓
-Transaction & Asset Tracing
-        ↓
-Evidence & Findings
-        ↓
-Recovery Strategy
-        ↓
-Resolution
+## MLDetect
 
-**```**
+### Trusted Wealth Recovery & Financial Fraud Investigation
+
+**Investigate • Trace • Recover**
+
+[Website](https://mldetect.com/) • [GitHub](https://github.com/mldetect) • [Blog](https://mldetect.com/blog/)
+
+</div>
+
 ---
 
 ## 🌐 Official Website

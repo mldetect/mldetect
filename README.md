@@ -234,6 +234,7 @@ Recovery Strategy
         ↓
 Resolution
 
+**```**
 ---
 
 ## 🌐 Official Website
